@@ -1,0 +1,28 @@
+Package: ktuples
+Title: K-Tuples Matching for Observational Studies
+Version: 0.0.0.9000
+Authors@R: 
+    c(person("Dili", "Maduabum", , "maduabum@umich.edu", role = c("aut", "cre")),
+      person("Katherine", "Brumberg", , "kbrum@umich.edu", role = "aut"))
+Description: Implements k-tuples matching for observational studies, where each
+    matched set contains either k-1 treated units and one control or one treated
+    unit and k-1 controls. Provides a three-step network algorithm and a
+    randomized rounding approach for constructing such designs, along with
+    sensitivity analysis tools.
+License: GPL (>= 3)
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Imports:
+    MASS,
+    optmatch,
+    rcbalance,
+    rlang,
+    rlemon,
+    sensitivityfull
+Suggests:
+    gurobi,
+    rrelaxiv,
+    sampling,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
